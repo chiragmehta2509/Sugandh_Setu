@@ -1,0 +1,102 @@
+.points-counter {
+  background: white;
+  border-radius: 8px;
+  padding: 24px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.points-counter.loading,
+.points-counter.error {
+  text-align: center;
+  padding: 40px;
+  color: #666;
+}
+
+.points-counter.error {
+  color: #d32f2f;
+}
+
+.points-balance {
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+.points-balance h2 {
+  font-size: 18px;
+  color: #666;
+  margin: 0 0 8px 0;
+}
+
+.balance-value {
+  font-size: 48px;
+  font-weight: bold;
+  color: #2e7d32;
+}
+
+.milestone-progress {
+  margin-bottom: 24px;
+}
+
+.progress-header {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 8px;
+  font-size: 14px;
+  color: #666;
+}
+
+.progress-bar {
+  height: 24px;
+  background: #e0e0e0;
+  border-radius: 12px;
+  overflow: hidden;
+  margin-bottom: 4px;
+}
+
+.progress-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #4caf50, #2e7d32);
+  transition: width 0.3s ease;
+}
+
+.progress-percentage {
+  text-align: right;
+  font-size: 12px;
+  color: #666;
+}
+
+.achieved-milestones h3 {
+  font-size: 16px;
+  margin: 0 0 12px 0;
+  color: #333;
+}
+
+.milestone-badges {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.milestone-badge {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 16px;
+  background: #f5f5f5;
+  border-radius: 20px;
+  font-size: 14px;
+}
+
+.badge-icon {
+  font-size: 20px;
+}
+
+.badge-label {
+  color: #333;
+}
+
+@media (max-width: 768px) {
+  .balance-value {
+    font-size: 36px;
+  }
+}

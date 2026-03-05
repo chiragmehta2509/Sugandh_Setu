@@ -1,0 +1,70 @@
+.milestone-progress-component {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  padding: 20px;
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.circular-progress {
+  position: relative;
+  width: 120px;
+  height: 120px;
+  flex-shrink: 0;
+}
+
+.circular-progress svg {
+  width: 100%;
+  height: 100%;
+}
+
+.progress-text {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+}
+
+.percentage {
+  font-size: 24px;
+  font-weight: bold;
+  color: #4caf50;
+}
+
+.milestone-info {
+  flex: 1;
+}
+
+.milestone-name {
+  font-size: 18px;
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 4px;
+}
+
+.milestone-target {
+  font-size: 16px;
+  color: #666;
+  margin-bottom: 8px;
+}
+
+.points-needed {
+  font-size: 14px;
+  color: #2e7d32;
+  font-weight: 500;
+}
+
+@media (max-width: 768px) {
+  .milestone-progress-component {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .circular-progress {
+    width: 100px;
+    height: 100px;
+  }
+}

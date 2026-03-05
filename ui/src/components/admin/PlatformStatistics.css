@@ -1,0 +1,105 @@
+.platform-statistics {
+  background: white;
+  border-radius: 8px;
+  padding: 24px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.platform-statistics.loading,
+.platform-statistics.error {
+  text-align: center;
+  padding: 40px;
+  color: #666;
+}
+
+.platform-statistics.error {
+  color: #d32f2f;
+}
+
+.stats-summary {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 16px;
+  margin-bottom: 32px;
+}
+
+.summary-card {
+  background: #f5f5f5;
+  padding: 20px;
+  border-radius: 8px;
+  text-align: center;
+}
+
+.summary-card h3 {
+  margin: 0 0 12px 0;
+  font-size: 14px;
+  color: #666;
+  font-weight: 500;
+}
+
+.summary-value {
+  font-size: 32px;
+  font-weight: bold;
+  color: #2e7d32;
+}
+
+.recent-activity h3 {
+  margin: 0 0 16px 0;
+  font-size: 18px;
+  color: #333;
+}
+
+.activity-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.activity-item {
+  padding: 12px;
+  background: #f9f9f9;
+  border-radius: 4px;
+  border-left: 3px solid #4caf50;
+}
+
+.activity-time {
+  font-size: 12px;
+  color: #999;
+  margin-bottom: 4px;
+}
+
+.activity-details {
+  font-size: 14px;
+  color: #333;
+}
+
+.user-name {
+  font-weight: 600;
+  color: #1976d2;
+}
+
+.weight {
+  font-weight: 600;
+  color: #333;
+}
+
+.points {
+  font-weight: 600;
+  color: #2e7d32;
+}
+
+.no-data {
+  text-align: center;
+  padding: 40px;
+  color: #999;
+}
+
+@media (max-width: 768px) {
+  .stats-summary {
+    grid-template-columns: 1fr;
+  }
+
+  .summary-value {
+    font-size: 24px;
+  }
+}

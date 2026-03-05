@@ -1,0 +1,110 @@
+.collection-centers-page {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 24px;
+}
+
+.collection-centers-page h1 {
+  margin-bottom: 24px;
+}
+
+.info-banner {
+  background: #fff3cd;
+  border: 1px solid #ffc107;
+  border-radius: 4px;
+  padding: 12px 16px;
+  margin-bottom: 24px;
+}
+
+.info-banner p {
+  margin: 0;
+  color: #856404;
+}
+
+.centers-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.center-card {
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.center-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.center-header h3 {
+  margin: 0;
+  color: #333;
+}
+
+.distance-badge {
+  background: #4caf50;
+  color: white;
+  padding: 4px 12px;
+  border-radius: 12px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.center-details {
+  margin-bottom: 16px;
+}
+
+.center-details p {
+  margin: 8px 0;
+  color: #666;
+}
+
+.center-address {
+  font-size: 16px;
+}
+
+.center-contact,
+.center-hours {
+  font-size: 14px;
+}
+
+.directions-btn {
+  width: 100%;
+  padding: 12px;
+  background: #2196f3;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.directions-btn:hover {
+  background: #1976d2;
+}
+
+.loading,
+.error,
+.no-centers {
+  text-align: center;
+  padding: 40px;
+  color: #666;
+}
+
+.error {
+  color: #d32f2f;
+}
+
+@media (max-width: 768px) {
+  .center-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+}

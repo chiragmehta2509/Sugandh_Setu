@@ -1,0 +1,52 @@
+/* High Contrast Toggle Styles */
+.high-contrast-toggle {
+  background: transparent;
+  border: 2px solid currentColor;
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  color: var(--text-primary, #333);
+}
+
+.high-contrast-toggle:hover {
+  background: rgba(0, 0, 0, 0.05);
+  transform: scale(1.05);
+}
+
+.high-contrast-toggle:focus {
+  outline: 3px solid #4CAF50;
+  outline-offset: 2px;
+}
+
+.high-contrast-toggle:active {
+  transform: scale(0.95);
+}
+
+/* High contrast mode active state */
+body.high-contrast .high-contrast-toggle {
+  background: #000;
+  color: #fff;
+  border-color: #fff;
+}
+
+body.high-contrast .high-contrast-toggle:hover {
+  background: #333;
+}
+
+/* Screen reader only text */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border-width: 0;
+}

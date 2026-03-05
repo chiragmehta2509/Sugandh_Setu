@@ -1,0 +1,70 @@
+.about-page {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 24px;
+}
+
+.about-page h1 {
+  margin-bottom: 32px;
+  color: #333;
+}
+
+.about-section {
+  background: white;
+  padding: 24px;
+  margin-bottom: 24px;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.about-section h2 {
+  color: #2e7d32;
+  margin-top: 0;
+  margin-bottom: 16px;
+}
+
+.about-section p {
+  line-height: 1.6;
+  color: #666;
+}
+
+.about-section ul {
+  line-height: 1.8;
+  color: #666;
+}
+
+.contact-info p {
+  margin: 8px 0;
+}
+
+.partners-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 16px;
+  margin-top: 16px;
+}
+
+.partner-card {
+  padding: 16px;
+  background: #f5f5f5;
+  border-radius: 4px;
+  text-align: center;
+}
+
+.partner-card h3 {
+  font-size: 16px;
+  color: #333;
+  margin: 0 0 8px 0;
+}
+
+.partner-card p {
+  font-size: 14px;
+  color: #666;
+  margin: 0;
+}
+
+@media (max-width: 768px) {
+  .partners-grid {
+    grid-template-columns: 1fr;
+  }
+}

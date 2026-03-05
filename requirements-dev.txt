@@ -1,0 +1,16 @@
+# Development dependencies for SugandhSetu Core Module
+
+# Include production dependencies
+-r requirements.txt
+
+# Test coverage reporting
+pytest-cov>=4.1.0
+
+# Test mocking
+pytest-mock>=3.12.0
+
+# Code formatting
+black>=23.12.1
+
+# Code linting
+flake8>=7.0.0
